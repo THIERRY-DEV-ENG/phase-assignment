@@ -1,0 +1,120 @@
+
+body{
+  
+
+    font-family: 'Courier New', monospace; 
+    line-height: 1.6;
+    font-size: 16px;
+}
+    
+
+#top{
+    color: red;
+    background: fixed;
+    text-align: left;
+    margin-top: 50px
+    
+
+    
+    
+}
+#na{
+    color: red;
+    text-size-adjust: 50px;
+    background: fixed;
+    text-align: center;
+    margin-top: 50px;
+    height: 40px;
+    
+}
+#marginn{
+    text-size-adjust: center;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    
+    columns: 5;
+
+}
+#na{
+    color:antiquewhite;
+    background-color: red;
+    size: 50px;
+    border-color: red;
+    height: 40px;
+}
+#ne{
+    color: red;
+    height: 40px;
+    border-color: red;
+}
+
+#name{
+    display: grid;
+}
+
+
+
+.article-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+nav a {
+    color: black;
+    text-decoration: none;
+    list-style: none;
+
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: right;
+    gap: 6px;
+    padding: 10px ;
+    position:sticky
+
+}
+.frames{
+    background-color: brown;
+    color: antiquewhite;
+    text-align: center;
+    display: block;
+    border: 2px solid #007BFF;
+    
+    
+}
+.link{
+    background: black;
+    color: antiquewhite;
+    text-align: center;
+    display: block;
+    border: 2px solid #007BFF;  
+    padding: 10px;
+    line-height: 1.6;
+    font-size: 16px;
+    line-break: auto;
+    margin-top: 20px;   
+    margin-bottom: 20px;
+    text-decoration: none;
+ 
+    
+    
+}
+.frames aside {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem; 
+}
+.programs aside{
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    
+}
+.stat {
+  text-align: center;
+}
+
+    
+
